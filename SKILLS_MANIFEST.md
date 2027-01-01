@@ -25,3 +25,4 @@ added under `skills/` and `bridges/`.
 | [Void Bridge](bridges/void-bridge.md) | Lia / local agents | Bearer-token control surface over `/home/sin/Projects` at `127.0.0.1:8787`. | working |
 | [Supercode Local](bridges/supercode-local.md) | Supercode | Installed `supercode-cli` 0.1.99 launcher; login and project init pending. | in progress |
 | [Nous Portal](bridges/nous-portal.md) | Nous / Hermes / Lia | Shared Portal inference token; missing until interactive login. | blocked |
+| [Save Files Sync](bridges/save-files-sync.md) | Hermes / Lia / OpenCode | Git-backed machine-state save repo for fallback boot formations at `/home/sin/save files`. | working |
